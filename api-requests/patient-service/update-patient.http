@@ -1,0 +1,13 @@
+### updates an existing patient
+PATCH http://localhost:4000/patients/a1321c0f-ea7d-4392-b98f-92ef0cf76dc0
+Content-Type: application/json
+
+{
+  "name": "updated user",
+  "email": "hri.upe@gmail.com",
+  "dateOfBirth": "2002-12-05",
+  "address": "updated address kelo"
+
+}
+
+###

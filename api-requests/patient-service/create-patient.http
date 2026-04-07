@@ -1,0 +1,13 @@
+### creates a new patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "testpatient ",
+  "address": "Create DTO wala h",
+  "email": "hrishabh.al@gmail.com",
+  "dateOfBirth": "2002-04-05",
+  "registeredDate": "2026-04-07"
+}
+
+###
